@@ -85,3 +85,4 @@ Expense Flow was developed to practice Django web development, user authenticati
 ## 👨‍💻 Developer
 
 Developed as a personal project.
+[![Architecture diagram of vikasvikky54438-ui/expense-tracker](https://gitdiagram.com/vikasvikky54438-ui/expense-tracker/diagram.png)](https://gitdiagram.com/vikasvikky54438-ui/expense-tracker?utm_source=readme&utm_medium=picture)
